@@ -1,0 +1,9 @@
+How can a while loop be used for data validation when collecting input?
+A while loop is a fundamental tool for data validation. While loops are one of the 
+most effective ways to ensure a program receives the correct data before executing it. It allows a
+ program to repeatedly prompt a user to input until the provided value meets the requirements. The proceeding 
+ of a for loop is Ask, Check, Loop, Exit. A while loop prompts the user for input, then the while loop evaluates
+  if the input is against the loop’s parameters. If the input is invalid it will trigger an error message and 
+  ask you to try again or it might exit the loop and print the exit statement. The loop will repeat the loop 
+  until the user enters something valid. Once the requirements are met the loop condition becomes false and the 
+  program exits the loop and continues with the code outside of the loop.
